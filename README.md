@@ -1,4 +1,4 @@
-# DevOps Lab 07: CI Pipeline
+# DevOps Lab 07: ![CI](https://github.com/<username>/devops-lab07-<username>/actions/workflows/ci.yml/badge.svg)
 
 โค้ดเครื่องคิดเลขสำหรับใบงานปฏิบัติการที่ 7 รายวิชา 02-323-306 การพัฒนาและปฏิบัติการ (DevOps)
 
