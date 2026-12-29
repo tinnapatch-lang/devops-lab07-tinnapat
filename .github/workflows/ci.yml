@@ -22,13 +22,17 @@ jobs:
       - run: ruff format --check .
 
   test:
-    needs: lint          
+    needs: lint
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: [ "3.11", "3.12", "3.13" ]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python }}
       - run: pip install -r requirements.txt
       - run: pytest -v --cov=app --cov-report=term-missing --cov-fail-under=80
 
