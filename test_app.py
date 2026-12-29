@@ -26,7 +26,7 @@ def test_divide_by_zero():
 
 def test_power():
     assert power(2, 3) == 8
-    
+
 
 def test_chunk():
     assert chunk([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]
